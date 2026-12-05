@@ -110,8 +110,8 @@
     display: block;
 }
 
-.load {
+/* .load {
     width: 100%;
     grid-column: auto-fit;
-    /* grid-column: 1 / -1; */
-}
+
+} */

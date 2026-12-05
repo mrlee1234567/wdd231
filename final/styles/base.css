@@ -261,5 +261,6 @@ button {
     width: 100%;
     display: block;
     cursor: wait;
+    grid-column: auto-fit;
 }
 

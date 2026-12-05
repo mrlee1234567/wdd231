@@ -1,6 +1,6 @@
 /* profile styles ---------------------------------- */
 
-main {
+#profile {
     --profile-bg: white;
     --profile-txt: black;
 }
