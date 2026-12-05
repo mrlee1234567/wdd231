@@ -1,0 +1,37 @@
+@media only screen and (min-width: 38rem) {
+    /* profile styles ----------------------------- */
+    
+        .stl-gamer,
+        .stl-professional,
+        .stl-anonymous,
+        .stl-handle {
+            grid-template-columns: 1fr 1fr;
+        }
+    
+        /* 
+                    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        */
+    
+        h1,
+        .profile-posts {
+            grid-column: span 2;
+        }
+    
+        .profile-posts ul {
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        }
+    
+        .profile-posts li {
+            min-width: 200px;
+        }
+    
+        .profile-img {
+            width: 90%;
+            height: fit-content;
+        }
+    
+        .profile-img img {
+            width: auto;
+            height: 250px;
+        }
+}

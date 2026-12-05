@@ -1,0 +1,30 @@
+@media only screen and (min-width: 38rem) {
+
+    .navigation {
+        display: block;
+    }
+
+    .burger {
+        display: none;
+    }
+
+    .navigation ul {
+        flex-direction: row;
+    }
+
+    .navigation li {
+        width: 100%;
+        text-align: center;
+    }
+
+    .foot {
+        flex-direction: row;
+        min-height: 200px;
+    }
+
+    .foot-sec {
+        min-height: 200px;
+    }
+
+    
+}

@@ -1,0 +1,95 @@
+{
+    "data": [
+        {
+            "firstName": "Amina",
+            "lastName": "Smith",
+            "birthDate": "1954-04-18",
+            "avatarUrl": "https://randomapi.dev/api/avatars/image?style=initials&seed=aminasmith&name=Amina%20Smith",
+            "age": 72
+        },
+        {
+            "firstName": "Bobbie",
+            "lastName": "Dickens",
+            "birthDate": "1977-01-25",
+            "avatarUrl": "https://randomapi.dev/api/avatars/image?style=initials&seed=bobbiedickens&name=Bobbie%20Dickens",
+            "age": 49
+        },
+        {
+            "firstName": "Krystal",
+            "lastName": "Rolfson",
+            "birthDate": "1961-10-14",
+            "avatarUrl": "https://randomapi.dev/api/avatars/image?style=initials&seed=krystalrolfson&name=Krystal%20Rolfson",
+            "age": 65
+        },
+        {
+            "firstName": "Elinore",
+            "lastName": "Powlowski",
+            "birthDate": "1988-04-11",
+            "avatarUrl": "https://randomapi.dev/api/avatars/image?style=initials&seed=elinorepowlowski&name=Elinore%20Powlowski",
+            "age": 38
+        },
+        {
+            "firstName": "Julian",
+            "lastName": "Dicki",
+            "birthDate": "1983-02-22",
+            "avatarUrl": "https://randomapi.dev/api/avatars/image?style=initials&seed=juliandicki&name=Julian%20Dicki",
+            "age": 43
+        },
+        {
+            "firstName": "Lonnie",
+            "lastName": "Maggio",
+            "birthDate": "1999-10-23",
+            "avatarUrl": "https://randomapi.dev/api/avatars/image?style=initials&seed=lonniemaggio&name=Lonnie%20Maggio",
+            "age": 27
+        },
+        {
+            "firstName": "Megan",
+            "lastName": "Lockman",
+            "birthDate": "1964-04-08",
+            "avatarUrl": "https://randomapi.dev/api/avatars/image?style=initials&seed=meganlockman&name=Megan%20Lockman",
+            "age": 62
+        },
+        {
+            "firstName": "Neal",
+            "lastName": "Kris",
+            "birthDate": "1978-01-13",
+            "avatarUrl": "https://randomapi.dev/api/avatars/image?style=initials&seed=nealkris&name=Neal%20Kris",
+            "age": 48
+        },
+        {
+            "firstName": "Wilma",
+            "lastName": "Deckow",
+            "birthDate": "2008-09-05",
+            "avatarUrl": "https://randomapi.dev/api/avatars/image?style=initials&seed=wilmadeckow&name=Wilma%20Deckow",
+            "age": 18
+        },
+        {
+            "firstName": "Anahi",
+            "lastName": "Koss",
+            "birthDate": "2000-12-22",
+            "avatarUrl": "https://randomapi.dev/api/avatars/image?style=initials&seed=anahikoss&name=Anahi%20Koss",
+            "age": 25
+        },
+        {
+            "firstName": "mmbevis"
+        },
+        {
+            "firstName": "mrbutmungh",
+            "lastName": "filledwithbees"
+        },
+        {
+            "age":-100
+        }
+    ],
+    "meta": {
+        "endpoint": "users",
+        "count": 10,
+        "seed": 789480939,
+        "locale": "en",
+        "params": {
+            "minAge": 18,
+            "maxAge": 80
+        },
+        "generatedAt": "2026-11-29T07:42:48.228Z"
+    }
+}

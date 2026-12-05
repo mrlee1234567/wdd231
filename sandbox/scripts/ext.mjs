@@ -3,7 +3,8 @@ import { locale } from "./dates.mjs";
 export async function grab(link,writeTableObj=false) {
     let ob = {
         isok: false,
-        data: {}
+        data: {},
+        isgrab: true
     };
     try {
         const resp = await fetch(link);
@@ -99,7 +100,8 @@ export async function randomData(getType,grabamt=1,islocal=true,seedval=null,wri
                     sd = `&seed=${seedval}`
                     break;
             };
-            urlex = `users?count=${grabamt}${sd}${il}&fields=firstName%2ClastName%2CbirthDate%2CavatarUrl`;
+            urlex = `users?count=${grabamt}${sd}${il}&fields=firstName%2ClastName%2CbirthDate%2Cage`;
+            // %2CavatarUrl
             break;
         case 'username':
             urlex = `usernames?count=${grabamt}${sd}`;
@@ -118,21 +120,87 @@ export async function randomData(getType,grabamt=1,islocal=true,seedval=null,wri
     return grab(url,writeTableObj);
 };
 
-export function randomAvatarLink(username,style=null) {
-    let st = '';
+export function randomAvatarLink(username,userdata,style=null,isanon=false) {
+    // let st = '';
+    // switch (style) {
+    //     case 'identity','identicon','id':
+    //         st = '&style=identicon';
+    //         break;
+    //     case 'initials','initial','init','in':
+    //         st = '&style=initials';
+    //         break;
+    //     case 'shape','shapes','sp':
+    //         st = '&style=shapes';
+    //         break;
+    //     default:
+    //         break;
+    // };
+    // const url = `https://randomapi.dev/api/avatars/image?seed=${username}${st}`;
+    // return url;
+
+    // const username = userdata.name;
+    // const exdat = userdata.data;
+    let st = 'shadows';
+    let sd = username;
+    const rx = Math.random();
     switch (style) {
-        case 'identity','identicon','id':
-            st = '&style=identicon';
+        case 'handle':
+            if (isanon) {
+                if (rx <= 0.75) {
+                    st = 'identicon';
+                };
+                sd += (rx * 10).toFixed();
+            } else {
+                sd = `${userdata.firstName}_${userdata.lastName}${sd}`;
+                if (rx >= 0.75) {
+                    st = 'cats';
+                } else if (rx >= 0.5) {
+                    st = 'dogs';
+                };
+            };
             break;
-        case 'initials','initial','init','in':
-            st = '&style=initials';
+        case 'gamer':
+            st = 'pixel-art';
+            if (isanon) {
+                if (rx >=0.75) {
+                    st = 'dylan';
+                } else if (rx >= 0.5) {
+                    st = 'adventurer';
+                };
+                sd += (rx * 10).toFixed();
+            } else {
+                sd = `${userdata.firstName}_${userdata.lastName}${sd}`;
+                if (rx >= 0.75) {
+                    st = 'dylan';
+                } else if (rx >= 0.6) {
+                    st = 'adventurer';
+                } else if (rx >= 0.3) {
+                    st = 'initials';
+                };
+            };
+            
             break;
-        case 'shape','shapes','sp':
-            st = '&style=shapes';
+        case 'professional':
+            sd = `${userdata.firstName}_${userdata.lastName}${sd}`;
+            if (rx >= 0.75) {
+                st = 'lorelei';
+            } else if (rx >= 0.2) {
+                st = 'initials';
+
+            };
+            
             break;
         default:
+            sd += (rx * 10).toFixed();
+
             break;
     };
-    const url = `https://randomapi.dev/api/avatars/image?seed=${username}${st}`;
+
+    const url = `https://api.dicebear.com/11.x/${st}/svg?seed=${sd}`;
     return url;
+};
+
+export function wasGrabbed(data) {
+    const wg = data.isgrab || false;
+    return wg;
 };

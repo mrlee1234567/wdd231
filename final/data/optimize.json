@@ -1,0 +1,135 @@
+{
+    "mainFiles":{
+        "home":{
+            "common":["commonPageFunc", "buildUserProfiles", "buildPosts", "sortedUserPoints", "accountPreviewDialog"]
+        },
+        "join":{
+            "common":["commonPageFunc"],
+            "dates":["now"],
+            "dialog":["dialogueFormer"]
+        },
+        "login":{"common":["commonPageFunc"]},
+        "profile":{
+            "form":["retrieveQueryItems"],
+            "user-profiles":["logInfo", "addNewProfile", "setCurrentLogin"],
+            "common": ["commonPageFunc", "buildUserProfiles", "buildPosts"],
+            "dates": ["now", "getDateDiff", "locale"],
+            "dialog": ["dialogueFormer"]
+        },
+        "search":{
+            "form": ["retrieveQueryItems"],
+            "common": ["commonPageFunc", "buildUserProfiles", "buildPosts", "accountPreviewDialog"]
+        }
+    },
+    "functionFiles": {
+        "common": {
+            "imports":{
+                "dates": ["setDate", "getDateDiff", "now"],
+                "ext": ["randomData"],
+                "int": ["localGrab", "localPlace", "localDataReset"],
+                "users": ["fetchUname", "buildAppendProfileBio"],
+                "madlib": ["buildFullText"],
+                "navigator": ["burgerActivation"],
+                "dialog": ["dialogueFormer"],
+                "user-profiles": ["logInfo"]
+            },
+            "exports":{
+                "commonPageFunc":["burgerActivation","setDate","logInfo","localDataReset"],
+                "buildUserProfiles":["getDateDiff","retrieveRawData","fetchUname","buildAppendProfileBio","localPlace"],
+                "retrieveRawData":["getDateDiff","randomData","localPlace"],
+                "buildPosts":["getDateDiff","retrieveRawData","buildUserProfiles","buildFullText","localPlace"],
+                "buildProfilePreview":[],
+                "consalidateUserPoints":["buildPosts"],
+                "sortedUserPoints":["consalidateUserPoints"],
+                "accountPreviewDialog":["dialogueFormer"]
+            }
+        },
+        "dates": {
+            "exports":{
+                "now":[],
+                "datetime":[],
+                "locale":[],
+                "setDate":["now","locale"],
+                "getDateDiff":[]
+            }
+        },
+        "dialog": {
+            "exports":{
+                "genericDialog":[],
+                "dialogueFormer":["dialogEmptyCloseButton"],
+                "dialogEmptyCloseButton":[]
+            }
+        },
+        "ext": {
+            "imports":{
+                "dates":["locale"]
+            },
+            "exports":{
+                "grab":[],
+                "fakeUser":["grab"],
+                "randomData":["grab"],
+                "randomAvatarLink":[],
+                "wasGrabbed":[]
+            }
+        },
+        "form": {
+            "exports": {
+                "getLinkQuery":[],
+                "retrieveQueryItems":["getLinkQuery"]
+            }
+        },
+        "int": {
+            "exports": {
+                "isStored":[],
+                "localGrab":["isStored"],
+                "localPlace":[],
+                "localRemove":[],
+                "localStorePop":["localRemove"],
+                "localDataReset":[]
+            }
+        },
+        "madlib": {
+            "exports": {
+                "buildMadlib":["replaceSubject","grabMadlibWord"],
+                "replaceSubject":[],
+                "buildStart":["buildProfile","buildMadlib"],
+                "buildMiddle":["buildMadlib","buildProfile"],
+                "buildEnd":["buildMadlib","replaceSubject"],
+                "buildFullText":["buildStart","buildMiddle","buildEnd","replaceSubject"]
+            }
+        },
+        "navigator": {
+            "exports": {
+                "burgerActivation":[]
+            }
+        },
+        "user-profiles": {
+            "imports": {
+                "int":["isStored", "localGrab", "localPlace", "localRemove"],
+                "dates": ["getDateDiff", "now"]
+            },
+            "exports": {
+                "logInfo": ["isStored", "localGrab", "getDateDiff", "localPlace"],
+                "getUserProfiles":["localGrab"],
+                "findUserProfile":["getUserProfiles"],
+                "addNewProfile":["getUserProfiles", "getDateDiff", "localPlace"],
+                "userProfileExists":["findUserProfile"],
+                "deleteProfile":["userProfileExists","localRemove"],
+                "setCurrentLogin":["userProfileExists", "findUserProfile", "localPlace"],
+                "logOut":["logInfo","localPlace"]
+            }
+        },
+        "users": {
+            "imports": {
+                "dates":["now"],
+                "ext":["wasGrabbed", "randomAvatarLink"],
+                "madlib":["buildMadlib"]
+            },
+            "exports": {
+                "defaultAvatarGet":["randomAvatarLink"],
+                "fetchUname":["wasGrabbed","buildOneUsername"],
+                "buildAppendProfileBio":["buildMadlib"]
+            }
+        }
+    }
+}

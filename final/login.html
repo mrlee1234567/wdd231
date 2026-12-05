@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TATTLER - Log In</title>
+
+    <script type="module" src="scripts/login.mjs"></script>
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/form.css">
+    <link rel="stylesheet" href="styles/login-form.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist+Pixel&family=Kode+Mono&display=swap" rel="stylesheet">
+
+    <meta name="description" content="TATTLER - The Social Media for Gossips, WDD231 final project, Jared Lee">
+    <meta name="author" content="Jared Lee">
+    
+    <meta property="og:title" content="Jared Lee - TATTLER Log In Page">
+    <meta property="og:description" content="TATTLER 'social media' Log In Page for Jared Lee's WDD231 Final">
+    <meta property="og:url" content="https://mrlee1234567.github.io/wdd231/">
+    
+    <meta property="og:image" content="https://mrlee1234567.github.io/wdd231/images/sandto.png">
+
+    <link rel="icon" href="favicon.ico">
+
+</head>
+
+<body>
+    <header>
+        <div class="headlogo"><img src="images/logo.svg" width="64" height="64" alt="logo" loading="lazy">
+            <p>TATTLER</p>
+            <button class="burger" id="hamburger" title="hamburger navigator"><img src="images/menu.svg" width="32"
+                    height="32" alt="CLOSE MENU" loading="lazy"></button>
+        </div>
+        <nav id="main-nav" class="navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="join.html">Join</a></li>
+                <li class="current"><a href="#" aria-current="page">Log In</a></li>
+                <li><a href="profile.html">User Profile</a></li>
+                <li><a href="search.html">Search</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <!-- use a hidden true input with query term "newlog" -->
+        <h1>Log In</h1>
+        <form method="GET" id="formin" action="profile.html">
+            <label>Username <input type="text" name="uname" id="uname" title="uname" required></label>
+            <label>Password <input type="password" name="password" id="password" title="password" required></label>
+            <input type="hidden" name="newlog" title="newlog" id="newlog" value="true">
+            <input type="submit" value="Log In">
+        </form>
+
+        <dialog id="gendialog"></dialog>
+
+    </main>
+    <footer>
+        <div class="foot">
+            <div class="foot-sec">
+                <p><a href="https://youtu.be/1qrYVIS5r_0">Intro Video</a></p>
+                <p><a href="data/apis-sofar.txt">API Reference</a></p>
+                <p><button id="resetbtn" class="reset-btn" title="Reset Internal Data (cannot be undone!)">RESET DATA</button></p>
+            </div>
+            <div class="foot-sec">
+                <p><span id="copyright"></span> Jared Lee</p>
+                <p><a href="../index.html">Back</a></p>
+            </div>
+            <div class="foot-sec" id="dates">
+                <p>date info</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

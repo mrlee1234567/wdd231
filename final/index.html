@@ -3,9 +3,116 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>TATTLER - Home</title>
+
+    <link rel="modulepreload" href="scripts/dates.mjs" as="script">
+    <link rel="modulepreload" href="scripts/common.mjs" as="script">
+    <link rel="modulepreload" href="data/default-data.mjs" as="script">
+    <link rel="modulepreload" href="scripts/home.mjs" as="script">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist+Pixel&family=Kode+Mono&display=swap" rel="stylesheet">
+
+    <link rel="preload" href="styles/base.css" as="style">
+    <link rel="preload" href="styles/larger.css" as="style">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Geist+Pixel&family=Kode+Mono&display=swap" as="style">
+
+
+    <meta name="description" content="TATTLER - The Social Media for Gossips, WDD231 final project, Jared Lee">
+    <meta name="author" content="Jared Lee">
+
+    <meta property="og:title" content="Jared Lee - TATTLER Home Page">
+    <meta property="og:description" content="TATTLER 'social media' Home Page for Jared Lee's WDD231 Final">
+    <meta property="og:url" content="https://mrlee1234567.github.io/wdd231/">
+
+    <meta property="og:image" content="https://mrlee1234567.github.io/wdd231/images/sandto.png">
+    <!-- until i can make a suitible og image, the party line will be sandto -->
+
+
+    <!-- apparently, modules defer by default -->
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    
+
+    
+
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/home.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <link rel="stylesheet" href="styles/home-larger.css">
+
+    <script type="module" src="scripts/home.mjs"></script>
+
+    <link rel="icon" href="favicon.ico">
+
 </head>
 <body>
-    
+    <header>
+        <div class="headlogo"><img src="images/logo.svg" width="64" height="64" alt="logo" loading="lazy">
+            <p>TATTLER</p>
+            <button class="burger" id="hamburger" title="hamburger navigator"><img src="images/menu.svg" width="32" height="32" alt="CLOSE MENU" loading="lazy"></button>
+        </div>
+        <nav id="main-nav" class="navigation">
+            <ul>
+                <li class="current"><a href="#" aria-current="page">Home</a></li>
+                <li><a href="join.html">Join</a></li>
+                <li><a href="login.html">Log In</a></li>
+                <li><a href="profile.html">User Profile</a></li>
+                <li><a href="search.html">Search</a></li>
+
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Welcome to Tattler.com!</h1>
+        <div class="sitehome">
+            <div class="siteinfo">
+                <section>
+                    <h2>What is Tattler?</h2>
+                    <p>How do you describe a place where you can gossip on your neighbors? There really isn't a way to do that, is there? That is waht Tattler is, the one stop shop to share your deepest secrets that aren't really yours.</p>
+                </section>
+                <section class="joincall">
+                    <h2>Join Today</h2>
+                    <a href="join.html">Join Tattler!</a>
+                </section>
+            </div>
+            <section>
+                <h2>Top User</h2>
+                <section class="top-user" id="top-user">
+                    <div class="load">
+                        <h3>Loading...</h3>
+                        <p>Please be patient.</p>
+                    </div>
+                </section>
+            </section>
+            <section class="tpsec">
+                <h2>Top Posts</h2>
+                <div class="top-posts" id="top-posts">
+                    <section class="load">
+                        <h3>Loading...</h3>
+                        <p>Please be patient.</p>
+                    </section>
+                </div>
+            </section>
+        </div>
+        <dialog id="gendialog"></dialog>
+    </main>
+    <footer>
+        <div class="foot">
+            <div class="foot-sec">
+                <p><a href="https://youtu.be/1qrYVIS5r_0">Intro Video</a></p>
+                <p><a href="data/apis-sofar.txt">API Reference</a></p>
+                <p><button id="resetbtn" class="reset-btn" title="Reset Internal Data (cannot be undone!)">RESET DATA</button></p>
+            </div>
+            <div class="foot-sec">
+                <p><span id="copyright"></span> Jared Lee</p>
+                <p><a href="../index.html">Back</a></p>
+            </div>
+            <div class="foot-sec" id="dates">
+                <p>date info</p>
+            </div>
+        </div>
+    </footer>
 </body>
 </html>

@@ -1,0 +1,35 @@
+@media only screen and (min-width: 38rem) {
+    /* home menu items */
+    
+        .top-posts {
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        }
+    
+        .top-posts section {
+            max-width: 350px;
+        }
+    
+        .sitehome {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+    
+        }
+    
+        .tpsec {
+            grid-column: span 2;
+        }
+    
+        .siteinfo {
+            display: flex;
+            flex-direction: column;
+    
+        }
+    
+        .siteinfo section {
+            height: 50%;
+        }
+    
+        .top-posts {
+            min-height: 600px;
+        }
+}

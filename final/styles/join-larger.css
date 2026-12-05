@@ -1,0 +1,42 @@
+@media only screen and (min-width: 38rem) {
+    input[type="checkbox"], .style-btn input {
+        width: 20px;
+        height: 20px;
+    }
+
+    .cb {
+        justify-content: center;
+    }
+
+    .accinf label {
+        flex-direction: row;
+        min-width: 340px;
+    }
+
+    .fsel {
+        display: block;
+        justify-self: center;
+    }
+
+    input[type="checkbox"]::after {
+        font-size: 1rem;
+        font-weight: 600;
+    }
+
+}
+
+@media only screen and (min-width: 780px) {
+    .accinf {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media only screen and (min-width: 1164px) {
+    .accinf {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .an {
+        grid-column: span 3;
+    }
+}

@@ -1,0 +1,117 @@
+/* home page content --------------------------*/
+
+.siteinfo a {
+    display: block;
+    color: var(--textcol1);
+    background-color: var(--bgcol1);
+    text-decoration: none;
+    border: 3px solid var(--textcol1);
+    padding: 0.5rem 1rem;
+    margin: 1rem;
+    text-align: center;
+}
+
+.siteinfo a:hover {
+    color: var(--bgcol1);
+    background-color: var(--textcol1);
+    border-color: var(--bgcol1);
+}
+
+.top-posts section {
+    /* border: dashed 5px var(--textcol1); */
+    border-style: dashed;
+    display: grid;
+    grid-template-areas:
+
+        'icn uname'
+        'post post'
+        'likes dislikes'
+
+    ;
+    padding: 0.75rem;
+    margin: 0;
+}
+
+.top-posts h3 {
+    grid-area: uname;
+}
+
+.top-posts h3:hover,
+.top-user h3:hover {
+    cursor: pointer;
+}
+
+.top-posts h3,
+.top-user h3 {
+    text-decoration: double 1.5px underline;
+}
+
+.top-posts img {
+    grid-area: icn;
+    justify-self: right;
+    align-content: center;
+    margin-top: 0.75rem;
+}
+
+.top-posts .pcont {
+    grid-area: post;
+}
+
+.top-posts .plike {
+    grid-area: likes;
+}
+
+.top-posts .pdlike {
+    grid-area: dislikes;
+}
+
+.plike,
+.pdlike {
+    text-align: center;
+}
+
+.top-posts {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin: 1rem;
+    min-height: 1700px;
+}
+
+.top-user {
+    border: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 400px;
+}
+
+.top-user figure {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.top-user img {
+    width: 6rem;
+}
+
+.top-user>p {
+    font-size: 120%;
+}
+
+.top-user h3 {
+    font-family: var(--head1);
+    font-size: 150%;
+    letter-spacing: 0.15rem;
+}
+
+.sitehome {
+    display: block;
+}
+
+.load {
+    width: 100%;
+    grid-column: auto-fit;
+    /* grid-column: 1 / -1; */
+}

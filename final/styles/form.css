@@ -1,0 +1,64 @@
+/* form styles ------------------------------------------- */
+
+input {
+    background-color: var(--accent1);
+    color: var(--accent4);
+    border: 2px solid var(--accent2);
+    border-radius: 1px;
+    height: 30px;
+    margin: 0.1rem;
+}
+
+select {
+    background-color: var(--accent1);
+    color: var(--accent3);
+    border: 1px solid var(--textcol4);
+    height: 44px;
+}
+
+select:hover {
+    cursor: pointer;
+}
+
+optgroup {
+    background-color: var(--accent1);
+    border: 2px solid var(--accent3);
+    color: var(--accent3);
+    font-family: var(--head1);
+}
+
+optgroup:nth-child(odd) {
+    background-color: var(--accent2);
+}
+
+option {
+    background-color: var(--accent1);
+    font-family: var(--body1);
+}
+
+option:nth-child(odd) {
+    background-color: var(--accent2);
+}
+
+.reqd {
+    text-decoration: var(--textcol1) underline double;
+}
+
+.reqd::after {
+    content: "*";
+}
+
+input[type="submit"] {
+    display: block;
+    height: 40px;
+    font-size: 1.3rem;
+    width: 95%;
+    margin: 0 auto;
+    font-family: var(--head1);
+}
+
+input[type="submit"]:hover {
+    cursor: pointer;
+    background-color: var(--accent2);
+    border-color: var(--accent4);
+}

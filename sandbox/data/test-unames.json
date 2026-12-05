@@ -1,0 +1,81 @@
+{
+    "data": [
+        {
+            "username": "raven.mint",
+            "style": "handle"
+        },
+        {
+            "username": "ash.river",
+            "style": "handle"
+        },
+        {
+            "username": "ai.sage",
+            "style": "handle"
+        },
+        {
+            "username": "zen.indigo",
+            "style": "handle"
+        },
+        {
+            "username": "elena.kane",
+            "style": "professional"
+        },
+        {
+            "username": "orbit_ash39",
+            "style": "handle"
+        },
+        {
+            "username": "niftycomet429",
+            "style": "anonymous"
+        },
+        {
+            "username": "opal_go85",
+            "style": "handle"
+        },
+        {
+            "username": "foggywalrus67",
+            "style": "anonymous"
+        },
+        {
+            "username": "tom.dean",
+            "style": "professional"
+        },
+        {
+            "username": "Sn1p3rAp3x",
+            "style": "gamer"
+        },
+        {
+            "username": "sam.carter",
+            "style": "professional"
+        },
+        {
+            "username": "zanycomet472",
+            "style": "anonymous"
+        },
+        {
+            "username": "daringphantom3844",
+            "style": "anonymous"
+        },
+        {
+            "username": "swiftwalrus1298",
+            "style": "anonymous"
+        },
+        {
+            "username": "tayglor.sgwifgt",
+            "style": "professional"
+        },
+        {
+            "username": "smartgeniosu420",
+            "style": "anonymous"
+        }
+    ],
+    "meta": {
+        "endpoint": "usernames",
+        "count": 15,
+        "seed": 1958028342,
+        "params": {
+            "maxLength": 20
+        },
+        "generatedAt": "2026-11-29T07:56:52.148Z"
+    }
+}

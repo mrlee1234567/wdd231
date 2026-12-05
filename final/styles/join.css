@@ -1,0 +1,146 @@
+/* join page styles -------------------------------------- */
+
+.accinf {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    justify-items: center;
+}
+
+.accinf label {
+    justify-content: space-between;
+    flex-direction: column;
+    width: 80%;
+}
+
+/* .accinf input {
+    width: 15rem;
+
+} */
+
+.an {
+    cursor: pointer;
+    text-decoration: underline;
+    justify-self: center;
+    flex-direction: row;
+}
+
+.an:hover {
+    text-decoration: underline double;
+}
+
+.cb {
+
+    justify-content: space-evenly;
+}
+
+label.cb:hover {
+    cursor: pointer;
+}
+
+.cb,
+.accinf label {
+    border-bottom: 2px solid var(--textcol1);
+    display: flex;
+}
+
+.style-btn {
+    display: flex;
+    flex-direction: column;
+    --stylebtn-bg: white;
+    --stylebtn-txt: black;
+}
+
+.style-btn label {
+    border: 3px solid var(--stylebtn-txt);
+    color: var(--stylebtn-txt);
+    background-color: var(--stylebtn-bg);
+    margin: 3px;
+    align-items: center;
+    border-radius: 3px;
+    display: flex;
+    font-size: 120%;
+}
+
+.style-btn input {
+    content: " ";
+    appearance: none;
+    width: 45px;
+    height: 45px;
+    border-radius: 30px;
+    accent-color: var(--stylebtn-bg);
+    background-color: var(--stylebtn-bg);
+    border-color: var(--stylebtn-txt);
+    margin: 3px;
+    justify-self: center;
+}
+
+.style-btn input:checked {
+    accent-color: var(--stylebtn-txt);
+    background-color: var(--stylebtn-txt);
+}
+
+.style-btn label:hover {
+    cursor: pointer;
+}
+
+.preview-green {
+    --stylebtn-txt: var(--textcol1);
+    --stylebtn-bg: var(--bgcol1);
+}
+
+.preview-yellow {
+    --stylebtn-txt: var(--textcol2);
+    --stylebtn-bg: var(--bgcol2);
+}
+
+.preview-blue {
+    --stylebtn-txt: var(--textcol3);
+    --stylebtn-bg: var(--bgcol3);
+}
+
+.preview-white {
+    --stylebtn-txt: var(--textcol4);
+    --stylebtn-bg: var(--bgcol4);
+}
+
+.fsel {
+    justify-self: center;
+}
+
+input[type="checkbox"] {
+    appearance: none;
+    width: 40px;
+    height: 40px;
+    background-color: var(--bgcol1);
+    border: 2px solid var(--textcol1);
+    color: var(--textcol1);
+    border-radius: 3px;
+}
+
+input[type="checkbox"]::after {
+    text-align: center;
+    display: block;
+    content: "";
+    font-size: 2rem;
+}
+
+input[type="checkbox"]:checked {
+    background-color: var(--textcol1);
+    border-color: var(--bgcol1);
+}
+
+input[type="checkbox"]:checked::after {
+    content: "✓";
+    color: var(--bgcol1);
+}
+
+.fdeco {
+    color: var(--accent2);
+    background-color: var(--accent1);
+    text-decoration: var(--accent3) line-through;
+}
+
+.fdeco input {
+    color: var(--accent2);
+}

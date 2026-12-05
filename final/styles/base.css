@@ -1,0 +1,265 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --bgcol1: #051005;
+    --bgcol2: #241d00;
+    --bgcol3: blue;
+    --bgcol4: ivory;
+
+    --textcol1: lime;
+    --textcol2: gold;
+    --textcol3: white;
+    --textcol4: black;
+
+    --accent1: lightgrey;
+    --accent2: dimgrey;
+    --accent3: #16161d;
+    --accent4: red;
+
+    --body1: 'Verdana', 'Tahoma', sans-serif;
+
+    --head1: 'Kode Mono', 'Lucida Console', monospace;
+    --head2: 'Geist Pixel', 'Calibri', sans-serif;
+    /* --textcol3: #16161d; */
+    /* forestgreen */
+}
+
+h1,h2, .headlogo {
+    font-family: var(--head1);
+}
+
+h1 {
+    text-align: center;
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 1.5rem;
+}
+
+h3, legend {
+    font-size: 1.25rem;
+    font-family: var(--head2);
+}
+
+h2,h3 {
+    padding: 0.5rem;
+}
+
+body {
+    background-color: var(--bgcol1);
+    color: var(--textcol1);
+    border: 10px solid var(--accent2);
+    font-family: var(--body1);
+    font-size: 1.1rem;
+}
+
+main {
+    width: 95%;
+    margin: 0 auto;
+}
+
+header, footer {
+    background-color: var(--accent1);
+    color: var(--textcol4);
+    padding: 1rem;
+}
+
+header {
+    border-bottom: 10px solid var(--accent2);
+}
+
+footer {
+    border-top: 10px solid var(--accent2);
+    font-family: var(--head1);
+}
+
+img.profile-icn {
+    width: 2.5rem;
+    height: auto;
+    background-color: var(--accent1);
+    border: 5px solid var(--accent2);
+    border-radius: 1rem;
+}
+
+section {
+    border: 5px solid var(--textcol1);
+    margin: 0.5rem;
+}
+
+.navigation a {
+    color: var(--textcol1);
+    background-color: var(--bgcol1);
+    border: 3px solid var(--textcol1);
+    padding: 0.5rem 1rem;
+}
+
+.navigation a:hover {
+    color: var(--bgcol1);
+    background-color: var(--textcol1);
+    border-color: var(--bgcol1);
+}
+
+.navigation ul {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navigation li {
+    border: 3px solid var(--accent2);
+    font-size: 1.2rem;
+}
+
+li.current {
+    border-color: var(--accent4);
+}
+
+.navigation {
+    display: none;
+}
+
+.navigation.show {
+    display: block;
+}
+
+.headlogo {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+}
+
+.headlogo p {
+    margin-left: 0.5rem;
+    font-size: 3rem;
+}
+
+.headlogo > img {
+    width: auto;
+    height: 90px;
+}
+
+.burger {
+    background-color: var(--bgcol4);
+    border: 3px solid var(--accent3);
+    width: auto;
+    height: 45px;
+    justify-items: center;
+    grid-column: span 2;
+}
+
+.burger img {
+    display: block;
+    /* align-self: center;
+    justify-self: center; */
+    /* margin-right: 5px; */
+    width: auto;
+    height: 100%;
+}
+
+.burger:hover {
+    cursor: pointer;
+    background-color: var(--accent1);
+}
+
+.foot {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.foot-sec {
+    margin: 1rem;
+    width: 100%;
+    border-bottom: 2px dotted var(--accent2);
+    justify-items: center;
+}
+
+.foot a, .navigation a {
+    display: block;
+    text-decoration: none;
+}
+
+.foot a {
+    font-size: 1.3rem;
+    color: var(--accent4);
+    text-decoration: double overline;
+}
+
+.reset-btn {
+    font-size: 2rem;
+    padding: 10px;
+    background-color: var(--accent4);
+    color: var(--bgcol4);
+    border: dashed 5px var(--textcol2);
+}
+
+.reset-btn:hover {
+    cursor: pointer;
+}
+
+dialog:modal {
+    color: var(--textcol1);
+    background-color: var(--bgcol1);
+    width: 90%;
+    max-width: 600px;
+}
+
+dialog::backdrop {
+    background-color: var(--bgcol1);
+    opacity: 0.75;
+}
+/* button.act-visit, button#closeModal */
+
+dialog button {
+    background-color: var(--bgcol1);
+    color: var(--textcol1);
+    border: 3px solid var(--textcol1);
+    text-align: center;
+}
+
+dialog button:hover {
+    cursor: pointer;
+    color: var(--bgcol1);
+    background-color: var(--textcol1);
+    border-color: var(--bgcol1);
+}
+
+dialog button#closeModal {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    width: 45px;
+    height: 45px;
+    background-color: var(--bgcol4);
+}
+
+dialog button.act-visit {
+    width: 100%;
+    min-height: 45px;
+}
+
+button img {
+    display: block;
+    height: 100%;
+    width: auto;
+}
+
+button {
+    align-items: center;
+    justify-items: center;
+}
+
+.load {
+    max-width: none;
+    /* min-width: none; */
+    width: 100%;
+    display: block;
+    cursor: wait;
+}
+

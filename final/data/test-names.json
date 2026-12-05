@@ -1,0 +1,91 @@
+{
+    "data": [
+        {
+            "firstName": "Maci",
+            "lastName": "Barton",
+            "birthDate": "1996-01-20",
+            "age": 30
+        },
+        {
+            "firstName": "Eleazar",
+            "lastName": "Crist",
+            "birthDate": "1974-01-13",
+            "age": 52
+        },
+        {
+            "firstName": "Leah",
+            "lastName": "Mante",
+            "birthDate": "2006-06-09",
+            "age": 20
+        },
+        {
+            "firstName": "Hellen",
+            "lastName": "Hirthe",
+            "birthDate": "2003-05-20",
+            "age": 23
+        },
+        {
+            "firstName": "Forrest",
+            "lastName": "McGlynn",
+            "birthDate": "1959-09-08",
+            "age": 67
+        },
+        {
+            "firstName": "Raymond",
+            "lastName": "Morissette",
+            "birthDate": "2008-10-29",
+            "age": 18
+        },
+        {
+            "firstName": "Katherine",
+            "lastName": "Collins-Walter",
+            "birthDate": "1985-12-11",
+            "age": 40
+        },
+        {
+            "firstName": "Nicolas",
+            "lastName": "Barrows",
+            "birthDate": "1976-02-28",
+            "age": 50
+        },
+        {
+            "firstName": "Maverick",
+            "lastName": "Murphy",
+            "birthDate": "1979-04-29",
+            "age": 47
+        },
+        {
+            "firstName": "Demarcus",
+            "lastName": "Kessler",
+            "birthDate": "1970-05-02",
+            "age": 56
+        },
+        {
+            "firstName": "Firstname",
+            "lastName": "McLastname",
+            "birthDate": "2000-01-01",
+            "age": 26
+        },
+        {
+            "firstName": "Mario",
+            "birthDate": "1985-11-13"
+        },
+        {
+            "firstName": "Diciembre",
+            "lastName": "Vacación",
+            "birthDate": "1997-12-25",
+            "age": 28
+        }
+    ],
+    "meta": {
+        "endpoint": "users",
+        "count": 10,
+        "seed": 208454762,
+        "locale": "en",
+        "params": {
+            "minAge": 18,
+            "maxAge": 80
+        },
+        "generatedAt": "2026-11-29T09:46:50.769Z"
+    }
+}

@@ -1,0 +1,132 @@
+/* profile styles ---------------------------------- */
+
+main {
+    --profile-bg: white;
+    --profile-txt: black;
+}
+
+#profile a {
+    text-decoration: none;
+    color: var(--accent4);
+}
+
+.profile-img {
+    display: flex;
+    width: fit-content;
+    flex-direction: column;
+    align-items: center;
+    border: 5px solid var(--profile-txt);
+    background-color: var(--profile-bg);
+    color: var(--profile-txt);
+    padding: 1rem;
+    /* align-self: center; */
+    justify-self: center;
+}
+
+.profile-img img {
+    /* width: 100px; */
+    width: 80%;
+    height: auto;
+    border: 5px solid var(--accent2);
+    border-radius: 15px;
+}
+
+.profile-img figcaption {
+    font-style: italic;
+    font-family: var(--head2);
+}
+
+.profile-deets ul {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    margin: 0.5rem 0;
+    padding: 0;
+}
+
+.profile-deets,
+.profile-posts {
+    color: var(--profile-txt);
+    background-color: var(--profile-bg);
+    border-color: var(--profile-txt);
+}
+
+.profile-posts ul {
+    display: grid;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+}
+
+.profile-deets li {
+    /* display: grid; */
+    border: 5px solid var(--profile-txt);
+    margin: 0 1rem;
+}
+
+.profile-posts li {
+    border: 5px solid var(--profile-txt);
+    /* display: grid;
+    grid-area: 
+    ''; */
+    margin: 5px;
+}
+
+.profile-posts li>p {
+    margin: 1.5rem;
+    font-size: 150%;
+}
+
+.postsubj {
+    display: flex;
+    justify-content: space-around;
+}
+
+.postsubj p {
+    border: 3px solid var(--profile-txt);
+    padding: 7px;
+}
+
+.postrank {
+    display: flex;
+    justify-content: space-around;
+}
+
+/* stl-gamer, - yellow
+stl-professional, - white
+stl-anonymous, - green
+stl-handle - blue */
+
+.stl-gamer,
+.stl-professional,
+.stl-anonymous,
+.stl-handle {
+    background-color: var(--profile-bg);
+    color: var(--profile-txt);
+    border: 3px solid var(--profile-txt);
+    justify-content: center;
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.stl-anonymous {
+    --profile-bg: var(--bgcol1);
+    --profile-txt: var(--textcol1);
+}
+
+.stl-gamer {
+    --profile-bg: var(--bgcol2);
+    --profile-txt: var(--textcol2);
+}
+
+.stl-handle {
+    --profile-bg: var(--bgcol3);
+    --profile-txt: var(--textcol3);
+}
+
+.stl-professional {
+    --profile-bg: var(--bgcol4);
+    --profile-txt: var(--textcol4);
+}
