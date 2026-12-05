@@ -126,7 +126,7 @@ export function buildMiddle(thruput,midSamples,wordSample,nameSample,relationSam
 
 export function buildEnd(beginning,endSamples,subject,wordSample,popMadLib=false) {
     const account = beginning.account;
-    console.table(endSamples);
+    // console.table(endSamples);
     const filt = endSamples.filter((i) => i.specify.includes(account));
     const selsen = filt[Math.floor(Math.random() * filt.length)];
     const infoSource = beginning.infoSrc;
