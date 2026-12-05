@@ -62,3 +62,7 @@ input[type="submit"]:hover {
     background-color: var(--accent2);
     border-color: var(--accent4);
 }
+
+.odisp {
+    color: var(--textcol4);
+}
